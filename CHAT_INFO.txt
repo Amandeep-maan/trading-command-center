@@ -1,0 +1,121 @@
+═══════════════════════════════════════════════════════════════════════════════
+📊 TRADING COMMAND CENTER - PROJECT INFO
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 WHAT IS IT?
+A private, AI-powered trading dashboard that tracks 5 major tech stocks (NVDA,
+AAPL, MSFT, AMZN, GOOGL) with real-time market data, SEC filings, and AI-powered
+analysis using Google Gemini.
+
+🛠️ TECH STACK
+Frontend: Next.js 16.2.3 + React 19 + Tailwind CSS 4
+Backend: Next.js API Routes
+APIs: Gemini (AI), Yahoo Finance (prices), SEC EDGAR (filings)
+Database: None (stateless)
+Deployment: Azure / Vercel / Docker
+
+📈 CORE FEATURES
+✅ Real-time stock prices (Yahoo Finance)
+✅ SEC filing tracker (10-K, 10-Q, 8-K, DEF 14A)
+✅ AI analyst powered by Google Gemini
+✅ Structured daily trading schedule (IST timezone)
+✅ Risk management rules
+✅ Password-protected login
+✅ Mobile responsive
+
+🏢 TRACKED COMPANIES (5)
+1. NVDA (NVIDIA) - AI Chips / Semiconductors - $2.75T
+2. AAPL (Apple) - Consumer Tech - $3.0T
+3. MSFT (Microsoft) - Cloud / AI - $2.9T
+4. AMZN (Amazon) - Cloud / E-commerce - $1.95T
+5. GOOGL (Alphabet) - Search / AI / Cloud - $1.95T
+
+📅 DAILY SCHEDULE (IST)
+4:00 PM  → Pre-market prep (45 min) + Ask AI
+5:00 PM  → Deep research (60 min) + Ask AI
+6:30 PM  → Technical analysis (30 min) + Ask AI
+7:00 PM  → Market opens (90 min) + Ask AI
+8:30 PM  → Mid-session check (15 min) + Ask AI
+10:00 PM → Power hour prep (15 min) + Ask AI
+1:30 AM  → Close + review (30 min) + AI report
+
+📊 DATA SOURCES
+SEC EDGAR - Official company filings (10-K, 10-Q, 8-K)
+Yahoo Finance - Live stock prices
+Federal Reserve - Economic data
+Reuters / Bloomberg - Breaking news
+
+💰 COST: $0/MONTH
+✓ SEC EDGAR: Free (government)
+✓ Yahoo Finance: Free
+✓ Gemini API: Free (with Pro subscription)
+✓ Azure: Free (student credits $100/year)
+✓ GitHub: Free
+✓ Deployment: Free
+
+🚀 QUICK START
+1. git clone https://github.com/Amandeep-maan/trading-command-center.git
+2. cd trading-command-center/trading-system
+3. npm install
+4. cp .env.example .env.local
+5. Get Gemini key from https://aistudio.google.com
+6. Edit .env.local (add password, API key, email)
+7. npm run dev
+8. Open http://localhost:3000
+
+🔐 SECURITY
+✓ Password-protected login
+✓ API keys in .env.local (never in code)
+✓ .gitignore prevents secrets exposure
+✓ No data logging
+✓ Private access only
+
+📱 UI COMPONENTS
+- Login screen (password)
+- Stock cards (price + filings)
+- Chat interface (ask AI)
+- Daily schedule (guidance)
+- Risk rules (constraints)
+- Dashboard (overview)
+
+🌐 DEPLOYMENT OPTIONS
+Option 1: Azure Static Web Apps (FREE - recommended)
+Option 2: Vercel (FREE tier)
+Option 3: Docker (any cloud)
+
+📦 PROJECT FILES
+README.md - User guide
+CONTRIBUTING.md - Dev guidelines
+DEPLOYMENT.md - Deploy steps
+PROJECT_INFO.md - Full details
+CHANGELOG.md - Version history
+Dockerfile - Container setup
+LICENSE - MIT
+
+🔗 LINKS
+GitHub: https://github.com/Amandeep-maan/trading-command-center
+Issues: https://github.com/Amandeep-maan/trading-command-center/issues
+Get Gemini Key: https://aistudio.google.com
+
+⚙️ ENVIRONMENT VARIABLES (.env.local)
+LOGIN_PASSWORD=your_password_here
+GEMINI_API_KEY=your_api_key_here
+SEC_USER_AGENT=Your Name your@email.com
+
+📋 RISK RULES ENFORCED
+1. Max 20% capital in any single stock
+2. Stop-loss at 8-10% below entry (always)
+3. Insider selling detected → Reduce 50%
+4. 2+ dimensions below 50 → Exit completely
+5. Never use more than 50% capital at once
+6. Never average down on losing position
+7. Max 2% total capital risk per trade
+
+✨ VERSION
+Current: v1.0.0
+Status: Active Development
+License: MIT
+
+═══════════════════════════════════════════════════════════════════════════════
+Made with ❤️ by Amandeep Maan
+═══════════════════════════════════════════════════════════════════════════════
