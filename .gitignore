@@ -1,0 +1,60 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.*.example
+
+# Node dependencies
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.code-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# Package manager lock files (optional - uncomment to ignore)
+# package-lock.json
+# yarn.lock
+
+# Local development
+.env.test.local
+.env.development.local
+
+# Temporary files
+*.tmp
+*.temp
+.cache
+
+# Azure
+azure-pipelines.yml

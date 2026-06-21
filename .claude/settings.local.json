@@ -4,7 +4,10 @@
       "Bash(git init *)",
       "Bash(git config *)",
       "Bash(git add *)",
-      "Bash(git commit -m 'Initial commit: trading-command-center project setup *)"
+      "Bash(git commit -m 'Initial commit: trading-command-center project setup *)",
+      "Bash(gh repo *)",
+      "PowerShell(gh repo create trading-command-center --source=\"c:\\\\Users\\\\Maan\\\\Documents\\\\As system\\\\trading-command-center\" --remote=origin --push --public)",
+      "Bash(git commit -m 'docs: Add comprehensive project documentation and CI/CD setup *)"
     ]
   }
 }
